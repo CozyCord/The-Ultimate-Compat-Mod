@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["hearth_and_home:stone_column", "twigs:stone_column"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "hearth_and_home:stone_column" },
+  "result": { "item": "twigs:stone_column", "count": 1 }
+}

@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["create:industrial_iron_window", "createdeco:industrial_iron_window"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "create:industrial_iron_window" },
+  "result": { "item": "createdeco:industrial_iron_window", "count": 1 }
+}

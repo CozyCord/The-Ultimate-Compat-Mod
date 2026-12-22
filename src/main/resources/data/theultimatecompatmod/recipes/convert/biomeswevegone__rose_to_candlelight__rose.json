@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["biomeswevegone:rose", "candlelight:rose"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "biomeswevegone:rose" },
+  "result": { "item": "candlelight:rose", "count": 1 }
+}

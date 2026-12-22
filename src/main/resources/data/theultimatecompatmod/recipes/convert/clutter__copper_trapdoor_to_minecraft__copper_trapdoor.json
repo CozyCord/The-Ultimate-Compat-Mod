@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["clutter:copper_trapdoor", "minecraft:copper_trapdoor"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "clutter:copper_trapdoor" },
+  "result": { "item": "minecraft:copper_trapdoor", "count": 1 }
+}

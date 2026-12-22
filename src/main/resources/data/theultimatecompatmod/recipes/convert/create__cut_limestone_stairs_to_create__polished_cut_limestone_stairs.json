@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["create:cut_limestone_stairs", "create:polished_cut_limestone_stairs"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "create:cut_limestone_stairs" },
+  "result": { "item": "create:polished_cut_limestone_stairs", "count": 1 }
+}

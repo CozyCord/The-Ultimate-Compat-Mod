@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["suppsquared:hexalia/item_shelf_willow", "suppsquared:natures_spirit/item_shelf_willow"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "suppsquared:hexalia/item_shelf_willow" },
+  "result": { "item": "suppsquared:natures_spirit/item_shelf_willow", "count": 1 }
+}

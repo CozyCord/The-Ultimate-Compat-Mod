@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["hearth_and_home:birch_lattice", "beautify:birch_trellis"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "hearth_and_home:birch_lattice" },
+  "result": { "item": "beautify:birch_trellis", "count": 1 }
+}

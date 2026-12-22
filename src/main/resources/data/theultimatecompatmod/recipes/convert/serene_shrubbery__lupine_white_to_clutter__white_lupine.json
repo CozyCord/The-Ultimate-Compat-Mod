@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["serene_shrubbery:lupine_white", "clutter:white_lupine"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "serene_shrubbery:lupine_white" },
+  "result": { "item": "clutter:white_lupine", "count": 1 }
+}

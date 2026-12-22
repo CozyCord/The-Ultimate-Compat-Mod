@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["chipped:cracked_tuff_bricks", "twigs:cracked_polished_tuff_bricks"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "chipped:cracked_tuff_bricks" },
+  "result": { "item": "twigs:cracked_polished_tuff_bricks", "count": 1 }
+}

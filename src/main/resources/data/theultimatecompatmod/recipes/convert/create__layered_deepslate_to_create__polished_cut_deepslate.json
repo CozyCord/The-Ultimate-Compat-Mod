@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["create:layered_deepslate", "create:polished_cut_deepslate"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "create:layered_deepslate" },
+  "result": { "item": "create:polished_cut_deepslate", "count": 1 }
+}

@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["clutter:waxed_exposed_copper_chain", "minecraft:waxed_exposed_copper_chain"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "clutter:waxed_exposed_copper_chain" },
+  "result": { "item": "minecraft:waxed_exposed_copper_chain", "count": 1 }
+}

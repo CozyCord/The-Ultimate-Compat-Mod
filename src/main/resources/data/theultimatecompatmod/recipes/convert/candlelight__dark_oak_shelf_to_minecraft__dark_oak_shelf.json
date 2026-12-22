@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["candlelight:dark_oak_shelf", "minecraft:dark_oak_shelf"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "candlelight:dark_oak_shelf" },
+  "result": { "item": "minecraft:dark_oak_shelf", "count": 1 }
+}

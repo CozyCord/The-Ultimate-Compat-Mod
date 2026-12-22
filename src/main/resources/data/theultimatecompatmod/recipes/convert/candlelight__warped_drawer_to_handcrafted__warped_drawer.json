@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["candlelight:warped_drawer", "handcrafted:warped_drawer"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "candlelight:warped_drawer" },
+  "result": { "item": "handcrafted:warped_drawer", "count": 1 }
+}

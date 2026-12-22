@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["natures_spirit:willow_leaves", "hexalia:willow_leaves"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "natures_spirit:willow_leaves" },
+  "result": { "item": "hexalia:willow_leaves", "count": 1 }
+}

@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["minecraft:birch_shelf", "candlelight:birch_shelf"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "minecraft:birch_shelf" },
+  "result": { "item": "candlelight:birch_shelf", "count": 1 }
+}

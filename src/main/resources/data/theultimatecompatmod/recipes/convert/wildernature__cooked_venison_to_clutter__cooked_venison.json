@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["wildernature:cooked_venison", "clutter:cooked_venison"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "wildernature:cooked_venison" },
+  "result": { "item": "clutter:cooked_venison", "count": 1 }
+}

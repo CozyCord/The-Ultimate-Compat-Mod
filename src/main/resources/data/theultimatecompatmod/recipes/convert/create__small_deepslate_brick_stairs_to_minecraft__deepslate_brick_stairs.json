@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["create:small_deepslate_brick_stairs", "minecraft:deepslate_brick_stairs"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "create:small_deepslate_brick_stairs" },
+  "result": { "item": "minecraft:deepslate_brick_stairs", "count": 1 }
+}

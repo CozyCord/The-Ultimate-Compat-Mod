@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["biomeswevegone:stripped_willow_log", "hexalia:stripped_willow_log"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "biomeswevegone:stripped_willow_log" },
+  "result": { "item": "hexalia:stripped_willow_log", "count": 1 }
+}

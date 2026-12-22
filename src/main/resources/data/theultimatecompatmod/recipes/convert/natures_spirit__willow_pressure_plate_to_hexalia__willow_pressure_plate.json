@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["natures_spirit:willow_pressure_plate", "hexalia:willow_pressure_plate"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "natures_spirit:willow_pressure_plate" },
+  "result": { "item": "hexalia:willow_pressure_plate", "count": 1 }
+}

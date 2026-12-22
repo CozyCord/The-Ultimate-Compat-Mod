@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["farmersdelight:cherry_cabinet", "candlelight:cherry_cabinet"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "farmersdelight:cherry_cabinet" },
+  "result": { "item": "candlelight:cherry_cabinet", "count": 1 }
+}

@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["candlelight:bamboo_cabinet", "farmersdelight:bamboo_cabinet"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "candlelight:bamboo_cabinet" },
+  "result": { "item": "farmersdelight:bamboo_cabinet", "count": 1 }
+}

@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["handcrafted:jungle_cupboard", "clutter:jungle_cupboard"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "handcrafted:jungle_cupboard" },
+  "result": { "item": "clutter:jungle_cupboard", "count": 1 }
+}

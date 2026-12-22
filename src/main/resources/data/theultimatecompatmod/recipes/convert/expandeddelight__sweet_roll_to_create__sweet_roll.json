@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["expandeddelight:sweet_roll", "create:sweet_roll"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "expandeddelight:sweet_roll" },
+  "result": { "item": "create:sweet_roll", "count": 1 }
+}

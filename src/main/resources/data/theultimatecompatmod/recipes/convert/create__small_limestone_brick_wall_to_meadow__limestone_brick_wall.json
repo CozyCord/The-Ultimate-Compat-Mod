@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["create:small_limestone_brick_wall", "meadow:limestone_brick_wall"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "create:small_limestone_brick_wall" },
+  "result": { "item": "meadow:limestone_brick_wall", "count": 1 }
+}

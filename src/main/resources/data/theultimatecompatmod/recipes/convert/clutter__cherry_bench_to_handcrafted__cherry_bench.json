@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["clutter:cherry_bench", "handcrafted:cherry_bench"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "clutter:cherry_bench" },
+  "result": { "item": "handcrafted:cherry_bench", "count": 1 }
+}

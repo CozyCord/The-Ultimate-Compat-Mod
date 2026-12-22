@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["biomeswevegone:beach_grass", "natures_spirit:beach_grass"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "biomeswevegone:beach_grass" },
+  "result": { "item": "natures_spirit:beach_grass", "count": 1 }
+}

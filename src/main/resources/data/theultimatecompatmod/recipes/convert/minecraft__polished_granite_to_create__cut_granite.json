@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["minecraft:polished_granite", "create:cut_granite"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "minecraft:polished_granite" },
+  "result": { "item": "create:cut_granite", "count": 1 }
+}

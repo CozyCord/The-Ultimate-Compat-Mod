@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["meadow:alpine_salt", "spelunkery:salt"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "meadow:alpine_salt" },
+  "result": { "item": "spelunkery:salt", "count": 1 }
+}

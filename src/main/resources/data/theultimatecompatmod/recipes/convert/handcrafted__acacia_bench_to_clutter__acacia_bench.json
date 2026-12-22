@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["handcrafted:acacia_bench", "clutter:acacia_bench"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "handcrafted:acacia_bench" },
+  "result": { "item": "clutter:acacia_bench", "count": 1 }
+}

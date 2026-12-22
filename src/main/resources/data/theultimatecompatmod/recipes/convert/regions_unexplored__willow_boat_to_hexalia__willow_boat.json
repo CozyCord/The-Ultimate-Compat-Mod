@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["regions_unexplored:willow_boat", "hexalia:willow_boat"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "regions_unexplored:willow_boat" },
+  "result": { "item": "hexalia:willow_boat", "count": 1 }
+}

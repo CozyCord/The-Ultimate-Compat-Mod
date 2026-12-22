@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["suppsquared:copper_lantern", "minecraft:copper_lantern"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "suppsquared:copper_lantern" },
+  "result": { "item": "minecraft:copper_lantern", "count": 1 }
+}

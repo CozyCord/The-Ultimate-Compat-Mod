@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["regions_unexplored:hibiscus", "natures_spirit:hibiscus"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "regions_unexplored:hibiscus" },
+  "result": { "item": "natures_spirit:hibiscus", "count": 1 }
+}

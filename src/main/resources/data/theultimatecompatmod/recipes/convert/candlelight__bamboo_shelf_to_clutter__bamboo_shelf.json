@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["candlelight:bamboo_shelf", "clutter:bamboo_shelf"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "candlelight:bamboo_shelf" },
+  "result": { "item": "clutter:bamboo_shelf", "count": 1 }
+}

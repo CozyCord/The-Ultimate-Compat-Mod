@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["friendsandfoes:oxidized_lightning_rod", "minecraft:oxidized_lightning_rod"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "friendsandfoes:oxidized_lightning_rod" },
+  "result": { "item": "minecraft:oxidized_lightning_rod", "count": 1 }
+}

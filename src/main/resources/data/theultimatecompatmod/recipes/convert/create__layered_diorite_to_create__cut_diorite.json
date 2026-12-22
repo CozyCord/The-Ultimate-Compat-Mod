@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["create:layered_diorite", "create:cut_diorite"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "create:layered_diorite" },
+  "result": { "item": "create:cut_diorite", "count": 1 }
+}

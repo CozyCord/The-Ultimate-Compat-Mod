@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["herbalbrews:lavender", "hexalia:lavender"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "herbalbrews:lavender" },
+  "result": { "item": "hexalia:lavender", "count": 1 }
+}

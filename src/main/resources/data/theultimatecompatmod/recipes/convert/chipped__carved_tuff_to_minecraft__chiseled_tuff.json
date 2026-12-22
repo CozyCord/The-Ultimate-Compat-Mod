@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["chipped:carved_tuff", "minecraft:chiseled_tuff"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "chipped:carved_tuff" },
+  "result": { "item": "minecraft:chiseled_tuff", "count": 1 }
+}

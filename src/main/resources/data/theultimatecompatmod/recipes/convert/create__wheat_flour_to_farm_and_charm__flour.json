@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["create:wheat_flour", "farm_and_charm:flour"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "create:wheat_flour" },
+  "result": { "item": "farm_and_charm:flour", "count": 1 }
+}

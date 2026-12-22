@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["minecraft:copper_chain", "clutter:copper_chain"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "minecraft:copper_chain" },
+  "result": { "item": "clutter:copper_chain", "count": 1 }
+}

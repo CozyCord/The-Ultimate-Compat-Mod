@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["fetzisasiandeco:blue_paper_lantern", "natures_spirit:blue_paper_lantern"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "fetzisasiandeco:blue_paper_lantern" },
+  "result": { "item": "natures_spirit:blue_paper_lantern", "count": 1 }
+}

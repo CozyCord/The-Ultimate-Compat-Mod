@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["minecraft:tuff_slab", "twigs:tuff_slab"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "minecraft:tuff_slab" },
+  "result": { "item": "twigs:tuff_slab", "count": 1 }
+}

@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["candlelight:birch_chair", "clutter:birch_chair"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "candlelight:birch_chair" },
+  "result": { "item": "clutter:birch_chair", "count": 1 }
+}

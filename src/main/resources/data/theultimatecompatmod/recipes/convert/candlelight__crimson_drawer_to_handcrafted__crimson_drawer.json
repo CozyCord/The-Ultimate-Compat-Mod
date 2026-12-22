@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["candlelight:crimson_drawer", "handcrafted:crimson_drawer"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "candlelight:crimson_drawer" },
+  "result": { "item": "handcrafted:crimson_drawer", "count": 1 }
+}

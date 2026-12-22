@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["create:polished_cut_diorite_slab", "create:cut_diorite_slab"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "create:polished_cut_diorite_slab" },
+  "result": { "item": "create:cut_diorite_slab", "count": 1 }
+}

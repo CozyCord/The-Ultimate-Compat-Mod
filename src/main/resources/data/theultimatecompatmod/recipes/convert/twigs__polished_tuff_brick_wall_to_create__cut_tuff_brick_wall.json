@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["twigs:polished_tuff_brick_wall", "create:cut_tuff_brick_wall"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "twigs:polished_tuff_brick_wall" },
+  "result": { "item": "create:cut_tuff_brick_wall", "count": 1 }
+}

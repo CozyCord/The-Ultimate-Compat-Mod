@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["beachparty:thatch", "hearth_and_home:thatch"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "beachparty:thatch" },
+  "result": { "item": "hearth_and_home:thatch", "count": 1 }
+}

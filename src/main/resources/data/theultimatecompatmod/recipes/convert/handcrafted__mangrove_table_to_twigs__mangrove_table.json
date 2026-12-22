@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["handcrafted:mangrove_table", "twigs:mangrove_table"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "handcrafted:mangrove_table" },
+  "result": { "item": "twigs:mangrove_table", "count": 1 }
+}

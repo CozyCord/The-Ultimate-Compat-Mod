@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["candlelight:oak_drawer", "handcrafted:oak_drawer"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "candlelight:oak_drawer" },
+  "result": { "item": "handcrafted:oak_drawer", "count": 1 }
+}

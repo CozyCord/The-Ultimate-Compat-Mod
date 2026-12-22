@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["clutter:crimson_table", "candlelight:crimson_table"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "clutter:crimson_table" },
+  "result": { "item": "candlelight:crimson_table", "count": 1 }
+}

@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["candlelight:acacia_table", "handcrafted:acacia_table"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "candlelight:acacia_table" },
+  "result": { "item": "handcrafted:acacia_table", "count": 1 }
+}

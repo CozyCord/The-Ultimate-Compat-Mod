@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["clutter:waxed_copper_button", "friendsandfoes:waxed_copper_button"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "clutter:waxed_copper_button" },
+  "result": { "item": "friendsandfoes:waxed_copper_button", "count": 1 }
+}

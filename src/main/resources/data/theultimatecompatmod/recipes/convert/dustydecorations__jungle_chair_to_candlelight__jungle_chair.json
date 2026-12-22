@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["dustydecorations:jungle_chair", "candlelight:jungle_chair"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "dustydecorations:jungle_chair" },
+  "result": { "item": "candlelight:jungle_chair", "count": 1 }
+}

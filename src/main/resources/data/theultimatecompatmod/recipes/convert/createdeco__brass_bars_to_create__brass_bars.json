@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["createdeco:brass_bars", "create:brass_bars"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "createdeco:brass_bars" },
+  "result": { "item": "create:brass_bars", "count": 1 }
+}

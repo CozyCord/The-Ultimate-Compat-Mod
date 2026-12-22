@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["candlelight:acacia_drawer", "handcrafted:acacia_drawer"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "candlelight:acacia_drawer" },
+  "result": { "item": "handcrafted:acacia_drawer", "count": 1 }
+}

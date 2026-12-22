@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["biomeswevegone:cut_pink_sandstone", "natures_spirit:cut_pink_sandstone"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "biomeswevegone:cut_pink_sandstone" },
+  "result": { "item": "natures_spirit:cut_pink_sandstone", "count": 1 }
+}

@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["clutter:nether_brick_chimney", "hearth_and_home:nether_brick_chimney"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "clutter:nether_brick_chimney" },
+  "result": { "item": "hearth_and_home:nether_brick_chimney", "count": 1 }
+}

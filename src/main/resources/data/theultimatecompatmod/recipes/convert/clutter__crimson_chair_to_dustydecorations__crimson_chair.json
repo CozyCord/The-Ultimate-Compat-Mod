@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["clutter:crimson_chair", "dustydecorations:crimson_chair"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "clutter:crimson_chair" },
+  "result": { "item": "dustydecorations:crimson_chair", "count": 1 }
+}

@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["farm_and_charm:dough", "bakery:cake_dough"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "farm_and_charm:dough" },
+  "result": { "item": "bakery:cake_dough", "count": 1 }
+}

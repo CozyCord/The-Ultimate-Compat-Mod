@@ -24,7 +24,7 @@ public class CompatConvertRecipe implements Recipe<Inventory> {
 
     @Override
     public boolean matches(Inventory inventory, World world) {
-        return this.ingredient.test(inventory.getStack(0));
+        return !this.result.isEmpty() && this.ingredient.test(inventory.getStack(0));
     }
 
     @Override

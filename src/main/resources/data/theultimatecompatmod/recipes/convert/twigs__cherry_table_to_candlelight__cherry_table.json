@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["twigs:cherry_table", "candlelight:cherry_table"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "twigs:cherry_table" },
+  "result": { "item": "candlelight:cherry_table", "count": 1 }
+}

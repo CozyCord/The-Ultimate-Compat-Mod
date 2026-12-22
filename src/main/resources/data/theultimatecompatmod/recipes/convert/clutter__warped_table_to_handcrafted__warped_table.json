@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["clutter:warped_table", "handcrafted:warped_table"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "clutter:warped_table" },
+  "result": { "item": "handcrafted:warped_table", "count": 1 }
+}

@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["handcrafted:mangrove_chair", "clutter:mangrove_chair"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "handcrafted:mangrove_chair" },
+  "result": { "item": "clutter:mangrove_chair", "count": 1 }
+}

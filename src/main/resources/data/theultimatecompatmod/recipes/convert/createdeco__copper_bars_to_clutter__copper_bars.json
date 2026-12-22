@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["createdeco:copper_bars", "clutter:copper_bars"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "createdeco:copper_bars" },
+  "result": { "item": "clutter:copper_bars", "count": 1 }
+}

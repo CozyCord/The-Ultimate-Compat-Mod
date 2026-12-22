@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["regions_unexplored:blue_lupine", "clutter:small_blue_lupine"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "regions_unexplored:blue_lupine" },
+  "result": { "item": "clutter:small_blue_lupine", "count": 1 }
+}

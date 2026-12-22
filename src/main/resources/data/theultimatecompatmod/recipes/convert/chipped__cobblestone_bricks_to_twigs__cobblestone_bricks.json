@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["chipped:cobblestone_bricks", "twigs:cobblestone_bricks"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "chipped:cobblestone_bricks" },
+  "result": { "item": "twigs:cobblestone_bricks", "count": 1 }
+}

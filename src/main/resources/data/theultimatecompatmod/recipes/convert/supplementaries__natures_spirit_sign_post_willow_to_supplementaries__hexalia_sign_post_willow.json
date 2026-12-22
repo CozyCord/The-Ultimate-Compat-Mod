@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["supplementaries:natures_spirit/sign_post_willow", "supplementaries:hexalia/sign_post_willow"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "supplementaries:natures_spirit/sign_post_willow" },
+  "result": { "item": "supplementaries:hexalia/sign_post_willow", "count": 1 }
+}

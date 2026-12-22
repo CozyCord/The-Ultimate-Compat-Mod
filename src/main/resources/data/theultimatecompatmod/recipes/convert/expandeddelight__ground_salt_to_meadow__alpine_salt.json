@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["expandeddelight:ground_salt", "meadow:alpine_salt"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "expandeddelight:ground_salt" },
+  "result": { "item": "meadow:alpine_salt", "count": 1 }
+}

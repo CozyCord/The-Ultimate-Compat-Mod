@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["hexalia:willow_sapling", "regions_unexplored:willow_sapling"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "hexalia:willow_sapling" },
+  "result": { "item": "regions_unexplored:willow_sapling", "count": 1 }
+}

@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["twigs:cobblestone_brick_slab", "hearth_and_home:cobblestone_brick_slab"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "twigs:cobblestone_brick_slab" },
+  "result": { "item": "hearth_and_home:cobblestone_brick_slab", "count": 1 }
+}

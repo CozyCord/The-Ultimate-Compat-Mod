@@ -16,6 +16,7 @@ public final class ConvertRecipeSorter {
     private static final int CAT_WOOD = 0;
     private static final int CAT_FARMING = 1;
     private static final int CAT_HOPS = 2;
+    private static final int CAT_STONE = 3;
     private static final int CAT_OTHER = 99;
 
     private static final String[] SUFFIX_ORDER = {
@@ -46,7 +47,7 @@ public final class ConvertRecipeSorter {
         "onion", "cabbage", "cabbage_seeds",
         "minced_beef", "bacon", "chicken_parts", "chicken_cuts",
         "lamb_ham", "mutton_chops",
-        "dough", "wheat_dough", "raw_pasta", "rotten_tomato",
+        "dough", "wheat_dough", "sweet_dough", "cake_dough", "raw_pasta", "rotten_tomato",
         "dog_food", "bacon_with_eggs", "bacon_and_eggs",
         "hops", "hop", "hops_seeds", "hop_seeds"
     };
@@ -57,7 +58,7 @@ public final class ConvertRecipeSorter {
 
     private static final java.util.Set<String> WOOD_MODS = java.util.Set.of(
         "biomeswevegone", "clutter", "natures_spirit", "regions_unexplored",
-        "beachparty", "meadow", "supplementaries", "suppsquared"
+        "beachparty", "meadow", "supplementaries", "suppsquared", "hexalia"
     );
     private static final java.util.Set<String> HOP_MODS = java.util.Set.of(
         "brewery", "alcocraftplus"
@@ -84,21 +85,28 @@ public final class ConvertRecipeSorter {
 
     private static int category(Identifier id) {
         String ns = id.getNamespace();
-        if (WOOD_MODS.contains(ns)) return CAT_WOOD;
-        if (HOP_MODS.contains(ns)) return CAT_HOPS;
-        if (ns.equals("farm_and_charm") || ns.equals("farmersdelight") || ns.equals("candlelight")) {
-            return CAT_FARMING;
-        }
-        if (ns.equals("clutter")) {
-            String path = id.getPath();
-            if (path.startsWith("hops")) return CAT_HOPS;
-            return CAT_WOOD;
-        }
+        String path = id.getPath();
+        if (path.endsWith("dough")) return CAT_FARMING;
+        if (path.contains("tuff")) return CAT_STONE;
+        if (HOP_MODS.contains(ns) && path.startsWith("hop") || path.startsWith("hops")) return CAT_HOPS;
+        if (isDuplicateWood(id)) return CAT_WOOD;
+        if (FARMING_HOP_PRIORITY.containsKey(path)) return CAT_FARMING;
         return CAT_OTHER;
+    }
+
+    private static boolean isDuplicateWood(Identifier id) {
+        return WOOD_MODS.contains(id.getNamespace()) && Character.isDigit(baseName(id).charAt(0));
     }
 
     private static int suffixPriority(Identifier id) {
         String path = id.getPath();
+
+        if (category(id) == CAT_STONE) {
+            if (path.endsWith("_slab")) return 1;
+            if (path.endsWith("_stairs")) return 2;
+            if (path.endsWith("_wall")) return 3;
+            return 0;
+        }
 
         if (path.contains("/sign_post_")) return SUFFIX_PRIORITY.get("sign_post");
         if (path.contains("/item_shelf_")) return SUFFIX_PRIORITY.get("item_shelf");

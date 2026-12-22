@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["clutter:mangrove_shelf", "minecraft:mangrove_shelf"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "clutter:mangrove_shelf" },
+  "result": { "item": "minecraft:mangrove_shelf", "count": 1 }
+}

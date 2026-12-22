@@ -1,0 +1,8 @@
+{
+  "fabric:load_conditions": [
+    { "condition": "fabric:registry_contains", "registry": "minecraft:item", "values": ["herbalbrews:hibiscus", "natures_spirit:hibiscus"] }
+  ],
+  "type": "theultimatecompatmod:convert",
+  "ingredient": { "item": "herbalbrews:hibiscus" },
+  "result": { "item": "natures_spirit:hibiscus", "count": 1 }
+}
