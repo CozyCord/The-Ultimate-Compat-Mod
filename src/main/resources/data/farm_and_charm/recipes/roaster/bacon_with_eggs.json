@@ -8,10 +8,10 @@
                             "tag":  "theultimatecompatmod:farming/bacon"
                         },
                         {
-                            "item":  "minecraft:egg"
+                            "tag":  "c:eggs"
                         },
                         {
-                            "item":  "minecraft:egg"
+                            "tag":  "c:eggs"
                         },
                         {
                             "tag":  "farm_and_charm:butter"

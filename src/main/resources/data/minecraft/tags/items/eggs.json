@@ -2,6 +2,9 @@
   "replace": false,
   "values": [
     { "id": "minecraft:egg", "required": false },
-    { "id": "duckling:duck_egg", "required": false }
+    { "id": "duckling:duck_egg", "required": false },
+    { "id": "minecraft:turtle_egg", "required": false },
+    { "id": "clutter:emperor_penguin_egg", "required": false },
+    { "id": "clutter:kiwi_bird_egg", "required": false }
   ]
 }
