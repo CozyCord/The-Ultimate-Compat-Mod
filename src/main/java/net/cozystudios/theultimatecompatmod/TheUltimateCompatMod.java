@@ -1,6 +1,7 @@
 package net.cozystudios.theultimatecompatmod;
 
 import net.cozystudios.theultimatecompatmod.farming.FarmingDuplicates;
+import net.cozystudios.theultimatecompatmod.placed.DropPacks;
 import net.cozystudios.theultimatecompatmod.placed.PlacedLoserRegistry;
 import net.cozystudios.theultimatecompatmod.wood.WoodDuplicates;
 import net.cozystudios.theultimatecompatmod.workbench.ModRegistry;
@@ -22,5 +23,6 @@ public class TheUltimateCompatMod implements ModInitializer {
 
         ModRegistry.register();
         PlacedLoserRegistry.register();
+        DropPacks.register();
     }
 }

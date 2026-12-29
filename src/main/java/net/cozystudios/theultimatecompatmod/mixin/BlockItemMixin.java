@@ -21,7 +21,7 @@ public abstract class BlockItemMixin {
         if (result == null || !result.isAccepted()) return;
         World world = ctx.getWorld();
         if (world.isClient) return;
-        if (!PlacedLoserRegistry.isLoserStack(ctx.getStack())) return;
+        if (!PlacedLoserRegistry.isLoserItem((BlockItem) (Object) this)) return;
         PlacedLoserTracker.mark(world, ctx.getBlockPos());
     }
 }

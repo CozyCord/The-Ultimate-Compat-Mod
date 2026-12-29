@@ -3,11 +3,14 @@ package net.cozystudios.theultimatecompatmod.placed;
 import com.google.gson.JsonDeserializationContext;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonSerializationContext;
+import net.minecraft.block.BlockState;
+import net.minecraft.block.enums.DoubleBlockHalf;
 import net.minecraft.loot.condition.LootCondition;
 import net.minecraft.loot.condition.LootConditionType;
 import net.minecraft.loot.context.LootContext;
 import net.minecraft.loot.context.LootContextParameters;
 import net.minecraft.server.world.ServerWorld;
+import net.minecraft.state.property.Properties;
 import net.minecraft.util.JsonSerializer;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.math.Vec3d;
@@ -28,6 +31,11 @@ public final class PlacedLoserCondition implements LootCondition {
         ServerWorld world = context.getWorld();
         if (world == null) return false;
         BlockPos pos = BlockPos.ofFloored(origin);
+        BlockState state = context.get(LootContextParameters.BLOCK_STATE);
+        if (state != null && state.contains(Properties.DOUBLE_BLOCK_HALF)
+                && state.get(Properties.DOUBLE_BLOCK_HALF) == DoubleBlockHalf.UPPER) {
+            pos = pos.down();
+        }
         return PlacedLoserTracker.isMarked(world, pos);
     }
 

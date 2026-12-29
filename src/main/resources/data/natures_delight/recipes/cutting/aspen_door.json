@@ -1,17 +1,26 @@
 {
-    "type":  "farmersdelight:cutting",
-    "ingredients":  [
-                        {
-                            "tag":  "theultimatecompatmod:wood/aspen/doors"
-                        }
-                    ],
-    "tool":  {
-                 "type":  "farmersdelight:tool",
-                 "tag":  "c:tools/axes"
-             },
-    "result":  [
-                   {
-                       "item":  "natures_spirit:aspen_planks"
-                   }
-               ]
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "natures_delight",
+        "natures_spirit"
+      ]
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "natures_spirit:aspen_door"
+    }
+  ],
+  "tool": {
+    "fabric:type": "farmersdelight:tool_action",
+    "action": "axe_dig"
+  },
+  "result": [
+    {
+      "item": "natures_spirit:aspen_planks"
+    }
+  ]
 }
